@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>View Post - Blog Platform</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/index.html" class="logo">📝 BlogSpace</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="container">
+    <a href="/index.html" class="back-link">&larr; Back to all posts</a>
+
+    <div id="post-container"></div>
+
+    <div class="card" style="margin-top:2rem;">
+      <h2 style="font-size:1.2rem; margin-bottom:1rem;">Comments</h2>
+
+      <form id="comment-form" onsubmit="handleAddComment(event)" style="margin-bottom:1.5rem;">
+        <div class="form-group">
+          <textarea id="comment-text" placeholder="Write a comment..." style="min-height:80px;" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-sm">Post Comment</button>
+      </form>
+
+      <div id="comments-container"></div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/post.js"></script>
+</body>
+</html>

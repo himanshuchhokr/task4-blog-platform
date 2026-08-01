@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Post - Blog Platform</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/index.html" class="logo">📝 BlogSpace</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="container">
+    <a href="/index.html" class="back-link">&larr; Back to all posts</a>
+
+    <div class="card form-card" style="max-width:640px;">
+      <h1 class="page-title" id="form-title-heading" style="font-size:1.5rem;">Create New Post</h1>
+      <div id="alert-box"></div>
+      <form onsubmit="handlePostSubmit(event)">
+        <div class="form-group">
+          <label for="title">Title</label>
+          <input type="text" id="title" required placeholder="An interesting title" />
+        </div>
+        <div class="form-group">
+          <label for="content">Content</label>
+          <textarea id="content" required placeholder="Write your post content here..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="tags">Tags (comma separated)</label>
+          <input type="text" id="tags" placeholder="tech, life, coding" />
+        </div>
+        <button type="submit" class="btn" id="submit-btn">Publish Post</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

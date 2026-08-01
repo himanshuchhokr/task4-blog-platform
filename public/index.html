@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Platform - Home</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/index.html" class="logo">📝 BlogSpace</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <div class="container">
+    <h1 class="page-title">Latest Posts</h1>
+
+    <form class="search-bar" onsubmit="handleSearch(event)">
+      <input type="text" id="search-input" placeholder="Search posts by title or content..." />
+      <button type="submit" class="btn">Search</button>
+    </form>
+
+    <div id="posts-container"></div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
